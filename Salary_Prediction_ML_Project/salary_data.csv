@@ -1,0 +1,1201 @@
+degree,years_experience,industry,job_role,salary
+Master's,21.0,IT,Data Scientist,1957046
+Bachelor's,5.9,Manufacturing,Quality Engineer,706289
+Master's,3.0,Education,Administrator,602646
+Master's,2.3,Manufacturing,Production Supervisor,785336
+High School,5.0,Healthcare,Research Associate,649573
+PhD,9.8,Education,Lecturer,1124845
+Master's,25.0,Healthcare,Administrator,2368569
+Master's,4.4,Education,Administrator,687721
+Bachelor's,5.9,Healthcare,Research Associate,682502
+Bachelor's,15.9,IT,Data Analyst,1503022
+Bachelor's,6.9,Manufacturing,Production Supervisor,686423
+PhD,6.5,IT,Software Engineer,1087057
+Master's,14.0,Retail,Business Analyst,1290800
+Master's,6.0,Manufacturing,Quality Engineer,629735
+Bachelor's,2.5,Healthcare,Research Associate,547867
+Bachelor's,12.2,Healthcare,Healthcare Analyst,1153659
+Bachelor's,1.3,Manufacturing,Operations Analyst,482193
+High School,10.9,Finance,Data Analyst,1063413
+Master's,5.6,Finance,Data Analyst,795948
+Master's,4.5,Healthcare,Healthcare Analyst,649111
+Master's,4.4,Finance,Data Analyst,784156
+Bachelor's,5.0,Education,Administrator,642052
+PhD,4.0,IT,IT Support,740355
+Master's,7.6,Education,Lecturer,929974
+Master's,4.1,Healthcare,Administrator,627937
+Bachelor's,5.6,Manufacturing,Production Supervisor,736556
+Bachelor's,0.8,IT,IT Support,496018
+High School,5.6,Healthcare,Administrator,535013
+Bachelor's,3.9,Education,Lecturer,517063
+Master's,10.4,Finance,Financial Analyst,1121942
+Master's,4.6,IT,Software Engineer,962978
+PhD,9.4,Manufacturing,Operations Analyst,1064981
+Bachelor's,8.7,IT,Data Analyst,836116
+Bachelor's,8.8,Finance,Financial Analyst,771570
+Bachelor's,4.7,Healthcare,Research Associate,732048
+Bachelor's,5.8,Manufacturing,Quality Engineer,730346
+Bachelor's,7.5,Manufacturing,Quality Engineer,899182
+Bachelor's,6.0,Education,Administrator,634753
+Bachelor's,4.6,Retail,Store Manager,651964
+Master's,2.7,IT,Software Engineer,790401
+Bachelor's,5.6,Healthcare,Healthcare Analyst,707115
+Master's,1.4,IT,Software Engineer,640104
+Master's,0.7,IT,Data Analyst,588042
+Bachelor's,2.2,Finance,Risk Analyst,684674
+Master's,8.8,Manufacturing,Production Supervisor,937820
+Master's,6.6,Retail,Store Manager,851510
+Bachelor's,8.8,Education,Lecturer,828726
+Bachelor's,3.2,Manufacturing,Production Supervisor,505054
+Master's,11.1,Education,Administrator,1158001
+Bachelor's,1.6,Finance,Accountant,518899
+Bachelor's,2.2,Retail,Business Analyst,507451
+High School,10.9,Retail,Operations Analyst,912661
+Master's,6.3,IT,Data Analyst,881967
+Master's,8.9,Healthcare,Research Associate,934124
+Master's,6.6,Education,Lecturer,797067
+Master's,3.6,Healthcare,Administrator,654615
+Bachelor's,2.0,Retail,Operations Analyst,520363
+Bachelor's,1.0,Retail,Business Analyst,328763
+Bachelor's,16.8,Healthcare,Healthcare Analyst,1580249
+High School,1.2,IT,Data Analyst,477826
+Master's,13.7,Healthcare,Administrator,1278622
+Bachelor's,6.0,Finance,Risk Analyst,757423
+Bachelor's,6.8,Healthcare,Healthcare Analyst,767985
+Master's,6.5,Manufacturing,Quality Engineer,784299
+Master's,8.1,Healthcare,Research Associate,1011750
+Bachelor's,3.0,Finance,Data Analyst,622922
+Bachelor's,0.6,Finance,Financial Analyst,595475
+Bachelor's,3.5,Education,Research Associate,544723
+High School,7.7,IT,Data Analyst,795980
+Bachelor's,2.2,Finance,Risk Analyst,633439
+Bachelor's,11.2,Retail,Operations Analyst,1089282
+Bachelor's,5.1,IT,IT Support,592360
+Master's,2.1,Healthcare,Healthcare Analyst,523682
+Bachelor's,6.2,Finance,Accountant,670825
+High School,7.6,IT,IT Support,704512
+Bachelor's,8.0,Healthcare,Research Associate,803246
+Bachelor's,10.9,Manufacturing,Operations Analyst,906997
+Master's,1.5,Finance,Financial Analyst,600280
+Bachelor's,11.0,IT,Software Engineer,997244
+Master's,11.6,IT,Data Scientist,1185359
+Master's,2.0,Manufacturing,Quality Engineer,672027
+Bachelor's,2.4,Retail,Operations Analyst,556033
+Master's,9.2,Finance,Data Analyst,1053177
+Bachelor's,4.1,Finance,Data Analyst,653019
+High School,12.8,Healthcare,Healthcare Analyst,982226
+High School,15.1,Healthcare,Research Associate,1171893
+Master's,2.1,Finance,Data Analyst,666391
+Bachelor's,2.9,IT,Software Engineer,747231
+Bachelor's,6.0,Manufacturing,Quality Engineer,805654
+Bachelor's,0.6,Healthcare,Research Associate,512190
+Bachelor's,1.0,Healthcare,Research Associate,444059
+Master's,2.6,Finance,Risk Analyst,726796
+Bachelor's,18.5,Retail,Business Analyst,1569563
+Bachelor's,6.7,Manufacturing,Quality Engineer,770323
+Bachelor's,3.3,Healthcare,Research Associate,744013
+Master's,2.4,Finance,Financial Analyst,580270
+Bachelor's,2.0,Education,Administrator,468746
+High School,3.5,Retail,Business Analyst,620764
+High School,3.4,IT,IT Support,461517
+PhD,4.7,Retail,Store Manager,697556
+PhD,7.8,Education,Lecturer,876212
+Master's,5.2,IT,Data Analyst,805886
+Bachelor's,9.5,Education,Lecturer,794313
+PhD,4.4,IT,Data Scientist,942494
+Master's,15.8,IT,Software Engineer,1569421
+Master's,9.4,IT,IT Support,1030372
+Bachelor's,6.5,Healthcare,Healthcare Analyst,726426
+Bachelor's,7.9,Manufacturing,Production Supervisor,841423
+High School,3.6,Healthcare,Research Associate,498736
+PhD,4.6,IT,Data Analyst,817581
+Bachelor's,4.5,Finance,Risk Analyst,908975
+Bachelor's,3.0,Retail,Operations Analyst,567220
+Bachelor's,1.7,Retail,Business Analyst,441211
+Bachelor's,8.1,Education,Lecturer,832940
+Bachelor's,10.6,IT,IT Support,925501
+Master's,7.4,Education,Research Associate,766864
+Master's,5.2,Education,Lecturer,657727
+Master's,20.5,Manufacturing,Production Supervisor,1798370
+Bachelor's,3.3,IT,Data Scientist,802503
+Master's,6.7,Retail,Business Analyst,870996
+Bachelor's,11.6,Healthcare,Healthcare Analyst,1105523
+Master's,2.2,IT,Data Analyst,592970
+High School,8.6,Finance,Data Analyst,847663
+Bachelor's,16.5,Healthcare,Healthcare Analyst,1450730
+High School,5.6,IT,IT Support,630359
+Bachelor's,6.3,Finance,Risk Analyst,844506
+Bachelor's,3.3,Healthcare,Administrator,615288
+Bachelor's,7.8,Retail,Operations Analyst,787930
+High School,2.9,IT,IT Support,545494
+Bachelor's,5.3,Manufacturing,Operations Analyst,809127
+Bachelor's,1.5,Retail,Business Analyst,496829
+PhD,0.3,Education,Lecturer,597257
+Bachelor's,3.9,Retail,Operations Analyst,644159
+Bachelor's,3.8,Finance,Risk Analyst,637229
+Bachelor's,4.1,Education,Lecturer,541561
+High School,9.2,Retail,Business Analyst,786808
+PhD,10.8,Finance,Risk Analyst,1160148
+Bachelor's,6.9,Healthcare,Research Associate,792931
+Master's,8.8,Manufacturing,Quality Engineer,988704
+High School,3.0,Healthcare,Research Associate,607585
+Bachelor's,2.4,Finance,Data Analyst,649831
+Bachelor's,7.9,Retail,Operations Analyst,786831
+PhD,2.1,Retail,Store Manager,468854
+Bachelor's,1.9,Healthcare,Research Associate,543388
+Bachelor's,25.0,Education,Administrator,2201875
+Bachelor's,5.8,Healthcare,Administrator,728490
+Bachelor's,3.8,Education,Research Associate,739506
+Bachelor's,3.5,Manufacturing,Production Supervisor,687639
+Bachelor's,1.5,Healthcare,Administrator,544029
+High School,6.8,IT,Data Analyst,716065
+Master's,4.4,Manufacturing,Production Supervisor,675455
+Master's,10.6,Finance,Financial Analyst,1127203
+Bachelor's,8.1,Finance,Risk Analyst,905817
+Bachelor's,4.3,Finance,Risk Analyst,791130
+High School,0.8,Retail,Store Manager,384799
+Master's,5.8,IT,Data Analyst,780860
+Bachelor's,5.5,Education,Research Associate,768793
+Master's,0.6,Retail,Operations Analyst,497850
+Master's,7.4,IT,Data Analyst,822410
+Master's,2.1,Manufacturing,Production Supervisor,585863
+High School,10.9,Manufacturing,Production Supervisor,955216
+PhD,5.2,Healthcare,Research Associate,878632
+Bachelor's,3.4,Education,Research Associate,559864
+High School,6.4,Healthcare,Healthcare Analyst,761616
+Bachelor's,6.2,Healthcare,Research Associate,774564
+Bachelor's,6.0,Healthcare,Administrator,641521
+Master's,10.0,Education,Research Associate,895214
+Master's,6.7,Manufacturing,Production Supervisor,901366
+Bachelor's,3.2,Healthcare,Research Associate,684139
+PhD,4.5,Retail,Business Analyst,789989
+Bachelor's,13.5,Education,Administrator,1233671
+Bachelor's,2.9,Retail,Store Manager,609480
+Bachelor's,7.4,Education,Administrator,809236
+PhD,10.2,Healthcare,Administrator,999877
+Bachelor's,7.9,Education,Administrator,903343
+High School,5.9,Finance,Data Analyst,776660
+Bachelor's,6.5,Finance,Data Analyst,817920
+PhD,8.2,Healthcare,Research Associate,928034
+Master's,2.9,Retail,Store Manager,612491
+Master's,5.5,Manufacturing,Operations Analyst,662381
+Master's,20.4,Healthcare,Administrator,1853047
+Master's,7.5,Healthcare,Administrator,798018
+Bachelor's,6.0,Finance,Data Analyst,841090
+Bachelor's,4.2,Manufacturing,Quality Engineer,619495
+Master's,2.9,Healthcare,Administrator,603613
+Master's,6.7,Manufacturing,Operations Analyst,784201
+Bachelor's,7.0,Healthcare,Research Associate,793520
+High School,5.2,Finance,Accountant,798210
+Master's,25.0,Retail,Business Analyst,2395229
+Bachelor's,3.1,Healthcare,Healthcare Analyst,629241
+PhD,2.6,IT,IT Support,688556
+Bachelor's,4.2,Healthcare,Healthcare Analyst,718273
+Bachelor's,5.3,Manufacturing,Quality Engineer,784048
+Master's,2.8,IT,Data Scientist,716662
+Bachelor's,6.6,Finance,Financial Analyst,853166
+Bachelor's,7.1,IT,Data Analyst,745773
+Bachelor's,8.9,Manufacturing,Production Supervisor,962260
+Master's,3.7,Education,Research Associate,786627
+Bachelor's,12.8,Retail,Business Analyst,1142277
+Bachelor's,8.5,Healthcare,Healthcare Analyst,749324
+Master's,3.1,Retail,Store Manager,645778
+PhD,2.8,Finance,Risk Analyst,726834
+Bachelor's,4.5,Education,Administrator,570882
+Bachelor's,7.1,Manufacturing,Operations Analyst,839927
+High School,7.8,Education,Administrator,732146
+Bachelor's,8.5,Education,Administrator,790723
+Bachelor's,19.6,Manufacturing,Operations Analyst,1649184
+Master's,1.1,Finance,Financial Analyst,635379
+Bachelor's,5.1,Manufacturing,Production Supervisor,663585
+Bachelor's,18.5,Education,Research Associate,1493350
+Master's,9.1,Retail,Operations Analyst,913761
+Bachelor's,2.4,Retail,Business Analyst,576874
+Bachelor's,6.3,Finance,Accountant,791023
+Master's,4.9,Manufacturing,Operations Analyst,647922
+Master's,4.8,IT,Data Analyst,863889
+Master's,3.7,Education,Research Associate,474377
+Bachelor's,6.0,Retail,Business Analyst,712986
+Bachelor's,11.3,IT,IT Support,1016889
+PhD,3.9,Manufacturing,Quality Engineer,752432
+Bachelor's,8.5,Retail,Operations Analyst,883958
+Bachelor's,9.5,Retail,Store Manager,961290
+Bachelor's,12.7,Healthcare,Healthcare Analyst,1098856
+Master's,2.7,IT,Data Scientist,803528
+PhD,5.6,Retail,Business Analyst,838928
+Bachelor's,3.3,Retail,Operations Analyst,465350
+PhD,6.0,Manufacturing,Production Supervisor,965535
+High School,6.0,Retail,Business Analyst,578480
+Bachelor's,2.2,IT,Data Scientist,711667
+Master's,6.2,Manufacturing,Quality Engineer,837747
+High School,20.2,IT,Data Analyst,1761228
+Bachelor's,7.8,Retail,Business Analyst,803453
+Bachelor's,1.8,Education,Administrator,527371
+PhD,2.6,Retail,Business Analyst,568776
+Bachelor's,5.4,Manufacturing,Quality Engineer,711521
+PhD,2.7,IT,Data Analyst,703748
+Master's,12.3,IT,Data Scientist,1253858
+Bachelor's,1.6,Healthcare,Healthcare Analyst,556069
+Master's,7.9,Education,Research Associate,940836
+High School,1.3,IT,Data Scientist,545288
+High School,5.4,Retail,Store Manager,651544
+Master's,2.3,Finance,Risk Analyst,712833
+Master's,8.8,Healthcare,Healthcare Analyst,900724
+Bachelor's,11.0,Finance,Accountant,1046433
+Bachelor's,7.1,Healthcare,Research Associate,789733
+Master's,11.3,Healthcare,Administrator,1031919
+Master's,0.4,IT,Data Analyst,598651
+Master's,6.2,Manufacturing,Production Supervisor,817652
+Bachelor's,7.8,Education,Administrator,682208
+Bachelor's,8.5,Retail,Operations Analyst,740101
+Bachelor's,7.5,Finance,Data Analyst,922604
+Master's,8.6,Retail,Operations Analyst,854854
+Master's,6.1,Retail,Operations Analyst,796833
+Bachelor's,1.8,Retail,Store Manager,534361
+Bachelor's,3.6,Healthcare,Healthcare Analyst,549588
+Bachelor's,12.3,Retail,Store Manager,971132
+Master's,11.5,Manufacturing,Operations Analyst,1213888
+Master's,7.7,IT,IT Support,928252
+High School,9.0,Finance,Accountant,847549
+High School,10.6,Education,Administrator,812662
+Bachelor's,7.6,IT,Data Scientist,932021
+Bachelor's,12.1,Healthcare,Administrator,997071
+Master's,11.9,Education,Administrator,1138600
+Bachelor's,24.1,IT,Software Engineer,2209289
+Bachelor's,3.8,Healthcare,Administrator,683680
+PhD,3.8,Finance,Accountant,751559
+Bachelor's,7.3,Manufacturing,Production Supervisor,736782
+Bachelor's,17.9,Finance,Data Analyst,1584508
+Bachelor's,12.7,Retail,Business Analyst,959591
+High School,9.7,IT,Software Engineer,971752
+High School,13.3,Retail,Store Manager,1051104
+High School,7.9,Education,Research Associate,799408
+Bachelor's,4.5,Retail,Business Analyst,541390
+High School,20.7,Retail,Operations Analyst,1777243
+Bachelor's,7.5,Finance,Risk Analyst,978339
+Master's,11.7,Retail,Business Analyst,1199425
+Bachelor's,0.4,Manufacturing,Operations Analyst,447373
+Bachelor's,0.5,Retail,Store Manager,481903
+Bachelor's,6.3,Retail,Business Analyst,661969
+Master's,2.7,Manufacturing,Production Supervisor,666748
+Master's,6.7,Healthcare,Research Associate,793274
+High School,3.8,IT,IT Support,470259
+Bachelor's,25.0,IT,Data Scientist,2317131
+Bachelor's,11.1,Healthcare,Research Associate,1034858
+Bachelor's,14.1,Education,Lecturer,1146599
+Bachelor's,0.7,Manufacturing,Operations Analyst,490845
+Bachelor's,9.6,Healthcare,Healthcare Analyst,831273
+High School,4.9,Finance,Risk Analyst,581539
+Bachelor's,14.3,Manufacturing,Quality Engineer,1339247
+Bachelor's,8.7,Manufacturing,Operations Analyst,942029
+High School,5.4,Retail,Business Analyst,572596
+Master's,2.0,Education,Research Associate,563805
+High School,6.2,Manufacturing,Operations Analyst,748668
+PhD,12.2,Retail,Store Manager,1188400
+High School,14.8,Healthcare,Administrator,1207467
+Master's,4.3,Retail,Business Analyst,779785
+PhD,23.7,Healthcare,Healthcare Analyst,2178586
+PhD,11.6,IT,Software Engineer,1273555
+Master's,2.7,Healthcare,Administrator,609240
+Master's,2.2,IT,Software Engineer,691670
+Master's,5.1,IT,Software Engineer,834863
+Master's,4.3,Retail,Store Manager,673336
+Bachelor's,7.9,Education,Lecturer,813036
+Bachelor's,5.8,Finance,Risk Analyst,768452
+Bachelor's,4.6,Retail,Business Analyst,721317
+Master's,1.4,IT,Data Analyst,559335
+Bachelor's,8.9,Finance,Financial Analyst,965073
+Bachelor's,1.3,Education,Lecturer,448407
+Master's,11.6,Finance,Financial Analyst,1219805
+Bachelor's,0.8,Education,Administrator,283858
+Bachelor's,1.2,Retail,Business Analyst,550309
+Bachelor's,2.7,IT,IT Support,546396
+Bachelor's,4.0,IT,IT Support,737298
+Bachelor's,3.4,Retail,Operations Analyst,550719
+Bachelor's,4.0,Manufacturing,Production Supervisor,629825
+Bachelor's,6.8,Manufacturing,Operations Analyst,907996
+Bachelor's,2.7,Healthcare,Administrator,537373
+Bachelor's,6.9,Healthcare,Research Associate,879325
+Master's,0.4,Education,Research Associate,483338
+Bachelor's,2.7,Manufacturing,Operations Analyst,597402
+PhD,1.1,IT,Data Scientist,736747
+PhD,11.5,Manufacturing,Production Supervisor,1205160
+Bachelor's,3.1,Education,Administrator,496640
+Bachelor's,8.5,IT,Software Engineer,918487
+Bachelor's,0.9,Healthcare,Healthcare Analyst,450293
+Master's,14.7,Education,Lecturer,1306683
+Master's,6.0,Manufacturing,Operations Analyst,782647
+Master's,5.5,IT,Software Engineer,927168
+Bachelor's,1.4,IT,Software Engineer,697608
+Master's,2.4,Manufacturing,Quality Engineer,551371
+Bachelor's,4.7,Healthcare,Healthcare Analyst,641693
+Master's,2.5,Retail,Business Analyst,521644
+Bachelor's,10.8,Manufacturing,Operations Analyst,1137686
+Master's,5.9,Retail,Business Analyst,811604
+Master's,2.5,Finance,Data Analyst,721187
+Bachelor's,9.7,Healthcare,Research Associate,862488
+Master's,4.2,IT,IT Support,723324
+High School,9.4,Manufacturing,Quality Engineer,890429
+Master's,3.7,Finance,Financial Analyst,745971
+High School,8.1,Healthcare,Research Associate,861139
+PhD,4.1,Healthcare,Administrator,883469
+Bachelor's,10.8,Finance,Risk Analyst,1049153
+PhD,0.9,IT,Software Engineer,625364
+Master's,1.9,Manufacturing,Quality Engineer,531746
+Bachelor's,5.0,Retail,Store Manager,754403
+Master's,3.2,Finance,Accountant,764153
+Master's,4.0,Healthcare,Administrator,669191
+PhD,8.8,Finance,Risk Analyst,1101128
+Bachelor's,3.9,Education,Lecturer,549725
+Bachelor's,7.1,Healthcare,Healthcare Analyst,872052
+High School,2.6,Retail,Operations Analyst,445506
+Master's,0.7,Finance,Risk Analyst,609495
+Bachelor's,9.3,IT,IT Support,976213
+Bachelor's,16.8,Manufacturing,Quality Engineer,1435772
+Bachelor's,6.5,Manufacturing,Quality Engineer,757727
+Bachelor's,5.2,Retail,Operations Analyst,676087
+Bachelor's,6.1,Retail,Store Manager,758898
+Master's,13.4,Retail,Business Analyst,1341310
+Master's,6.6,Manufacturing,Quality Engineer,871257
+Bachelor's,9.7,Healthcare,Healthcare Analyst,1006817
+Bachelor's,9.4,Healthcare,Administrator,894337
+PhD,11.4,IT,Data Scientist,1242601
+High School,5.1,Healthcare,Healthcare Analyst,682709
+High School,3.6,Healthcare,Research Associate,568331
+High School,8.2,IT,Data Scientist,834001
+Master's,10.8,Finance,Accountant,1084387
+Bachelor's,12.2,Manufacturing,Operations Analyst,1090764
+Master's,14.4,Healthcare,Research Associate,1284348
+Master's,10.2,Retail,Operations Analyst,1095425
+Bachelor's,3.5,Healthcare,Research Associate,653190
+Master's,6.5,Retail,Store Manager,872256
+Master's,6.1,Manufacturing,Quality Engineer,824323
+Bachelor's,5.6,IT,Software Engineer,836490
+Bachelor's,8.2,Finance,Accountant,840593
+Bachelor's,4.8,Education,Lecturer,650375
+Bachelor's,4.8,Manufacturing,Operations Analyst,680449
+Bachelor's,17.5,Finance,Data Analyst,1488588
+PhD,5.3,Manufacturing,Quality Engineer,780531
+Bachelor's,11.3,Retail,Business Analyst,1016189
+Bachelor's,11.7,Healthcare,Research Associate,1099918
+Master's,6.7,IT,Data Analyst,928388
+Bachelor's,4.9,Finance,Risk Analyst,752014
+PhD,2.7,Retail,Business Analyst,705877
+Master's,1.2,Education,Research Associate,510565
+Bachelor's,8.6,Retail,Store Manager,651323
+Bachelor's,7.4,Retail,Operations Analyst,758294
+PhD,9.5,IT,IT Support,1123184
+Master's,3.8,Finance,Data Analyst,648283
+PhD,18.6,IT,Data Analyst,1776773
+High School,7.9,IT,Data Analyst,938842
+Master's,5.2,Retail,Operations Analyst,680960
+Master's,0.7,Retail,Operations Analyst,496540
+Bachelor's,4.2,IT,Software Engineer,673639
+Bachelor's,9.8,Education,Lecturer,1021202
+Master's,14.2,Manufacturing,Quality Engineer,1292175
+High School,5.8,IT,Data Analyst,729631
+Bachelor's,15.7,Retail,Business Analyst,1441152
+Master's,2.6,Retail,Operations Analyst,638196
+Bachelor's,7.6,Manufacturing,Quality Engineer,773284
+Bachelor's,7.8,Education,Lecturer,763527
+Bachelor's,8.7,Healthcare,Administrator,900453
+Bachelor's,6.4,Education,Research Associate,697232
+PhD,7.3,Healthcare,Administrator,761979
+Master's,2.5,Retail,Operations Analyst,586539
+High School,13.3,IT,Data Analyst,1070948
+PhD,10.6,Finance,Risk Analyst,1308426
+Master's,7.1,Retail,Operations Analyst,840691
+Bachelor's,10.7,Finance,Accountant,985686
+Master's,13.6,Finance,Data Analyst,1278237
+High School,8.6,Education,Research Associate,660037
+PhD,19.9,Finance,Accountant,1798233
+Master's,9.1,Manufacturing,Production Supervisor,1021439
+Master's,2.9,Finance,Risk Analyst,885866
+High School,6.9,Finance,Data Analyst,841016
+Master's,11.0,Retail,Operations Analyst,1042217
+High School,13.6,Finance,Risk Analyst,1200571
+Bachelor's,6.5,IT,Data Analyst,770828
+Bachelor's,2.7,Education,Research Associate,679285
+Master's,4.8,Retail,Operations Analyst,697331
+Bachelor's,1.7,IT,Data Scientist,795916
+PhD,9.7,Education,Lecturer,1105181
+Master's,4.1,Manufacturing,Operations Analyst,585048
+High School,3.3,Education,Administrator,438313
+High School,10.3,IT,Data Analyst,926634
+High School,15.5,Retail,Business Analyst,1262060
+Master's,3.2,Manufacturing,Production Supervisor,642480
+Master's,6.5,Retail,Business Analyst,1017756
+Bachelor's,5.0,Healthcare,Research Associate,629980
+Master's,14.0,Retail,Store Manager,1252683
+High School,5.4,Manufacturing,Production Supervisor,675873
+Master's,2.5,IT,Data Scientist,754898
+PhD,5.6,Retail,Operations Analyst,808362
+Master's,12.1,Education,Administrator,1026545
+Master's,4.8,Finance,Financial Analyst,826522
+Master's,3.5,Manufacturing,Production Supervisor,695241
+High School,5.2,Healthcare,Research Associate,661694
+Bachelor's,2.5,Manufacturing,Operations Analyst,597063
+Bachelor's,5.0,Retail,Business Analyst,781820
+Bachelor's,3.7,Retail,Business Analyst,683303
+Master's,22.2,Finance,Financial Analyst,2091986
+Master's,0.9,Retail,Store Manager,415636
+Master's,2.8,Healthcare,Research Associate,601600
+Bachelor's,3.5,Education,Research Associate,572724
+Master's,2.5,Education,Lecturer,601402
+Bachelor's,7.7,Healthcare,Administrator,784308
+Bachelor's,3.2,Healthcare,Healthcare Analyst,550577
+Master's,1.5,Healthcare,Research Associate,495767
+PhD,6.1,Retail,Business Analyst,744873
+Master's,4.6,Healthcare,Research Associate,718928
+High School,3.3,Finance,Accountant,481072
+Master's,13.8,Healthcare,Healthcare Analyst,1213118
+High School,7.8,Finance,Risk Analyst,844996
+Master's,7.2,Healthcare,Administrator,757565
+Master's,8.0,IT,IT Support,945684
+Bachelor's,7.7,IT,Data Scientist,1018514
+High School,4.7,Education,Administrator,518687
+Bachelor's,3.2,IT,Software Engineer,677993
+PhD,6.2,Manufacturing,Operations Analyst,892333
+Bachelor's,4.7,Education,Lecturer,597990
+Master's,0.9,Education,Research Associate,455922
+Master's,2.3,Healthcare,Administrator,667372
+Bachelor's,4.2,Finance,Data Analyst,780872
+Bachelor's,10.5,Retail,Store Manager,986351
+PhD,6.2,Retail,Operations Analyst,892567
+Bachelor's,2.8,Manufacturing,Operations Analyst,447077
+Bachelor's,2.2,IT,Software Engineer,742399
+Master's,12.0,IT,IT Support,1183284
+Master's,4.9,Finance,Financial Analyst,890501
+PhD,0.2,IT,Software Engineer,680566
+Bachelor's,5.1,Retail,Operations Analyst,673380
+Bachelor's,9.0,Finance,Risk Analyst,986905
+Bachelor's,2.1,Finance,Data Analyst,638064
+Bachelor's,5.9,Retail,Store Manager,676536
+High School,6.3,Education,Administrator,694012
+Bachelor's,2.2,Finance,Data Analyst,516280
+Bachelor's,12.7,Healthcare,Research Associate,1104960
+Bachelor's,6.4,Manufacturing,Operations Analyst,895714
+Bachelor's,4.2,Manufacturing,Quality Engineer,612705
+Master's,4.9,Retail,Business Analyst,724286
+Master's,1.9,Retail,Business Analyst,526432
+Bachelor's,1.8,Retail,Business Analyst,545430
+Bachelor's,3.9,IT,Data Scientist,724943
+Bachelor's,4.1,Finance,Accountant,676135
+Bachelor's,4.7,Manufacturing,Production Supervisor,724576
+Bachelor's,13.5,IT,Software Engineer,1251030
+High School,8.7,Healthcare,Administrator,849542
+Bachelor's,1.0,IT,IT Support,555445
+Bachelor's,11.8,Retail,Operations Analyst,1113164
+Bachelor's,3.9,IT,Data Analyst,706935
+Bachelor's,9.3,IT,Data Scientist,1267324
+Bachelor's,4.1,Finance,Financial Analyst,796745
+Master's,6.1,IT,Data Scientist,963317
+Master's,2.0,Manufacturing,Quality Engineer,537065
+Master's,7.1,Healthcare,Research Associate,857891
+Bachelor's,10.0,Retail,Operations Analyst,1024911
+Master's,1.2,Finance,Data Analyst,733520
+Bachelor's,10.1,Manufacturing,Production Supervisor,1054229
+Bachelor's,3.2,Manufacturing,Quality Engineer,652437
+Master's,16.3,Manufacturing,Production Supervisor,1369984
+Bachelor's,9.4,Education,Lecturer,923994
+Bachelor's,8.3,Finance,Risk Analyst,886071
+Master's,5.0,Manufacturing,Operations Analyst,648314
+Master's,24.8,Education,Administrator,2248177
+PhD,3.9,Retail,Operations Analyst,746808
+Bachelor's,2.4,Manufacturing,Production Supervisor,608520
+Bachelor's,3.3,Manufacturing,Production Supervisor,628914
+Master's,11.2,Retail,Business Analyst,1120385
+Bachelor's,6.0,Manufacturing,Production Supervisor,672998
+Master's,5.4,Retail,Store Manager,718977
+Bachelor's,4.0,IT,Data Scientist,680037
+High School,5.2,Healthcare,Research Associate,510181
+High School,3.7,IT,Data Scientist,740542
+Master's,8.9,IT,Software Engineer,1010305
+High School,4.6,Healthcare,Administrator,640912
+Bachelor's,3.4,Finance,Risk Analyst,783843
+Bachelor's,10.6,Healthcare,Research Associate,963112
+Bachelor's,2.5,Healthcare,Administrator,583370
+Bachelor's,6.1,Manufacturing,Quality Engineer,709225
+Master's,0.8,Retail,Store Manager,366618
+High School,1.6,Retail,Business Analyst,451215
+Master's,4.2,Healthcare,Healthcare Analyst,687793
+Master's,3.7,Finance,Financial Analyst,733794
+Bachelor's,3.7,Education,Research Associate,725797
+Bachelor's,9.4,IT,Software Engineer,933147
+Master's,9.8,Manufacturing,Production Supervisor,1020319
+High School,6.9,Healthcare,Research Associate,664138
+Bachelor's,2.3,Finance,Financial Analyst,693637
+PhD,5.1,Manufacturing,Operations Analyst,819598
+PhD,17.8,Finance,Accountant,1703129
+Master's,23.3,Finance,Data Analyst,2131544
+Bachelor's,10.7,Manufacturing,Operations Analyst,949759
+Master's,2.4,Finance,Financial Analyst,755071
+Master's,5.2,Education,Lecturer,840502
+Bachelor's,6.6,IT,Software Engineer,914420
+Master's,5.9,Healthcare,Research Associate,743468
+High School,11.4,Education,Administrator,945639
+Bachelor's,9.2,Finance,Accountant,1113778
+Bachelor's,2.3,Education,Lecturer,526257
+Bachelor's,3.4,Education,Research Associate,676820
+Bachelor's,10.6,Retail,Store Manager,905247
+Master's,13.8,Finance,Accountant,1305416
+PhD,6.7,Education,Administrator,873672
+Bachelor's,14.9,Retail,Operations Analyst,1291324
+Master's,6.1,Education,Lecturer,722385
+PhD,2.7,Finance,Accountant,667781
+Bachelor's,8.6,Education,Lecturer,912086
+Bachelor's,25.0,IT,Data Scientist,2467651
+Bachelor's,1.9,Manufacturing,Quality Engineer,632089
+High School,14.5,Healthcare,Healthcare Analyst,1322305
+Master's,8.3,Manufacturing,Operations Analyst,925512
+Bachelor's,3.3,Manufacturing,Operations Analyst,581372
+Bachelor's,0.9,IT,Software Engineer,674614
+Bachelor's,0.5,Manufacturing,Production Supervisor,497350
+Bachelor's,3.7,Retail,Business Analyst,558540
+PhD,7.4,Healthcare,Healthcare Analyst,867614
+High School,10.1,Finance,Accountant,970113
+Bachelor's,11.7,Retail,Operations Analyst,1026519
+Bachelor's,6.9,IT,Software Engineer,897082
+Bachelor's,6.2,Healthcare,Healthcare Analyst,837115
+Bachelor's,4.3,Manufacturing,Operations Analyst,702937
+Bachelor's,7.5,Healthcare,Research Associate,916442
+High School,3.3,Retail,Operations Analyst,381050
+Bachelor's,2.0,Healthcare,Research Associate,560471
+Master's,5.9,Retail,Store Manager,796955
+Master's,9.6,IT,Data Scientist,1029580
+Master's,1.6,Education,Research Associate,500632
+Master's,3.7,Manufacturing,Operations Analyst,622768
+Master's,5.8,Finance,Accountant,833010
+High School,5.7,Finance,Risk Analyst,867211
+Bachelor's,8.1,Education,Research Associate,957686
+Bachelor's,17.4,Manufacturing,Production Supervisor,1435919
+Bachelor's,0.5,Manufacturing,Production Supervisor,485226
+Master's,17.9,IT,Data Analyst,1693540
+Bachelor's,17.0,Manufacturing,Operations Analyst,1484996
+Master's,10.2,Retail,Business Analyst,1050046
+Master's,6.6,IT,IT Support,867943
+Bachelor's,3.4,Healthcare,Research Associate,726492
+PhD,10.1,Healthcare,Healthcare Analyst,1154798
+Bachelor's,6.8,Retail,Business Analyst,714690
+Master's,4.4,Finance,Risk Analyst,870522
+Bachelor's,10.0,Healthcare,Administrator,1000204
+Bachelor's,11.1,Education,Administrator,994971
+Bachelor's,13.7,IT,IT Support,1294425
+High School,3.1,Education,Lecturer,503425
+Bachelor's,12.6,Education,Lecturer,1106318
+PhD,4.5,Education,Research Associate,751881
+Master's,6.6,Manufacturing,Quality Engineer,702014
+Bachelor's,7.5,Education,Administrator,764774
+Bachelor's,11.9,Education,Research Associate,1007742
+Bachelor's,9.3,Retail,Store Manager,799523
+High School,4.4,Healthcare,Healthcare Analyst,697011
+PhD,0.6,Healthcare,Healthcare Analyst,613973
+Bachelor's,8.1,Manufacturing,Production Supervisor,844279
+Bachelor's,6.4,Finance,Data Analyst,801088
+Bachelor's,1.8,Retail,Business Analyst,542851
+High School,6.9,Education,Administrator,733243
+Bachelor's,5.7,Manufacturing,Quality Engineer,677647
+Master's,13.6,Finance,Accountant,1293334
+Master's,18.7,Healthcare,Research Associate,1729906
+PhD,11.0,Healthcare,Research Associate,1007360
+Master's,5.5,Manufacturing,Operations Analyst,767258
+Bachelor's,6.1,Education,Lecturer,689296
+Master's,3.0,Education,Administrator,582301
+PhD,3.5,Retail,Operations Analyst,659394
+Master's,5.2,Retail,Business Analyst,764346
+PhD,4.8,Education,Administrator,859636
+Master's,1.7,Healthcare,Administrator,537345
+Master's,13.7,Manufacturing,Quality Engineer,1279843
+High School,14.9,Healthcare,Healthcare Analyst,1365157
+Master's,13.4,Manufacturing,Production Supervisor,1193537
+Bachelor's,15.3,Education,Administrator,1389476
+Bachelor's,22.2,Healthcare,Administrator,1932698
+Master's,3.0,Manufacturing,Production Supervisor,751823
+PhD,21.6,IT,IT Support,2059891
+PhD,4.3,Education,Administrator,728562
+Bachelor's,8.9,Healthcare,Research Associate,899992
+Master's,1.3,Healthcare,Research Associate,522037
+Master's,3.9,Manufacturing,Production Supervisor,687726
+Bachelor's,11.2,Finance,Risk Analyst,1194160
+Bachelor's,9.2,Manufacturing,Quality Engineer,915140
+High School,4.3,Education,Administrator,513020
+Master's,6.1,Healthcare,Healthcare Analyst,800899
+Bachelor's,3.6,IT,Data Scientist,821711
+PhD,11.1,Healthcare,Administrator,1194133
+Bachelor's,14.3,Finance,Data Analyst,1276677
+PhD,3.0,Healthcare,Healthcare Analyst,662542
+Bachelor's,5.7,Manufacturing,Quality Engineer,756058
+Master's,1.7,IT,Data Analyst,737690
+High School,6.8,Education,Administrator,738089
+Bachelor's,8.3,Finance,Data Analyst,855392
+Master's,7.2,Retail,Business Analyst,842235
+PhD,7.8,Education,Administrator,830111
+Master's,5.2,Finance,Accountant,783012
+High School,5.3,Manufacturing,Production Supervisor,734887
+Bachelor's,5.1,IT,Data Scientist,742731
+High School,3.8,IT,Data Analyst,517374
+High School,4.2,Retail,Business Analyst,524544
+Master's,8.0,Education,Research Associate,894675
+Master's,13.7,IT,Data Analyst,1361231
+Master's,2.6,Finance,Financial Analyst,733634
+Master's,5.3,Finance,Data Analyst,912020
+Master's,2.1,Healthcare,Research Associate,489599
+Master's,3.9,Finance,Accountant,810042
+High School,4.4,Finance,Financial Analyst,653514
+Bachelor's,6.5,Manufacturing,Operations Analyst,815547
+Master's,6.3,Finance,Data Analyst,801577
+Master's,5.6,Retail,Business Analyst,776522
+High School,7.6,Education,Lecturer,740558
+Bachelor's,2.8,Education,Research Associate,625724
+Master's,6.5,Finance,Accountant,764958
+High School,9.4,Education,Research Associate,829327
+Bachelor's,2.8,Retail,Store Manager,465060
+Master's,1.1,Finance,Data Analyst,650057
+Master's,11.1,Education,Research Associate,1105017
+Bachelor's,2.2,Healthcare,Research Associate,638066
+Master's,3.7,Education,Research Associate,617623
+Bachelor's,9.2,Healthcare,Administrator,956262
+Master's,2.6,Education,Research Associate,683659
+Bachelor's,10.6,IT,Data Scientist,1026557
+Bachelor's,3.3,Healthcare,Research Associate,651402
+Bachelor's,3.0,Finance,Accountant,693303
+Bachelor's,2.1,Finance,Data Analyst,597383
+Master's,3.3,Finance,Data Analyst,652900
+Bachelor's,8.4,Healthcare,Research Associate,938380
+High School,3.7,IT,Data Analyst,539432
+Bachelor's,11.1,Education,Administrator,962905
+Master's,5.8,Manufacturing,Operations Analyst,783992
+Master's,6.2,Education,Lecturer,823910
+PhD,2.9,Education,Administrator,595069
+Bachelor's,12.2,IT,Data Analyst,1116654
+Bachelor's,9.4,IT,IT Support,948758
+Bachelor's,9.3,Healthcare,Administrator,967057
+Bachelor's,5.0,Healthcare,Healthcare Analyst,853684
+PhD,1.9,Finance,Financial Analyst,620814
+Master's,6.4,Education,Administrator,788297
+Bachelor's,8.1,Manufacturing,Production Supervisor,775593
+Bachelor's,8.2,Education,Research Associate,897695
+PhD,7.5,IT,IT Support,883995
+Bachelor's,7.3,Education,Lecturer,735748
+Bachelor's,3.3,Finance,Risk Analyst,668297
+Bachelor's,3.4,Healthcare,Healthcare Analyst,616847
+High School,2.1,Healthcare,Administrator,475208
+Bachelor's,11.2,Education,Lecturer,1032273
+High School,18.2,Finance,Accountant,1538297
+Bachelor's,25.0,Finance,Risk Analyst,2268757
+Master's,6.7,Healthcare,Administrator,865706
+Bachelor's,7.3,Healthcare,Administrator,791158
+Bachelor's,5.1,Finance,Risk Analyst,875713
+PhD,6.6,Finance,Risk Analyst,937197
+Master's,2.6,Finance,Accountant,561052
+Bachelor's,5.1,Healthcare,Healthcare Analyst,707988
+Bachelor's,3.0,Healthcare,Administrator,655237
+Master's,4.6,Healthcare,Research Associate,744661
+Bachelor's,3.2,Education,Administrator,533421
+Bachelor's,8.2,Finance,Risk Analyst,904899
+PhD,8.9,Retail,Operations Analyst,1088513
+Bachelor's,7.1,Education,Administrator,682276
+Master's,3.4,Finance,Risk Analyst,719649
+Bachelor's,2.0,Finance,Financial Analyst,656052
+Master's,8.9,Finance,Risk Analyst,933617
+Bachelor's,5.8,Finance,Risk Analyst,919448
+Bachelor's,1.0,Healthcare,Healthcare Analyst,537573
+Bachelor's,6.4,IT,IT Support,841250
+Bachelor's,7.3,IT,IT Support,865878
+Master's,1.4,Healthcare,Healthcare Analyst,562327
+Bachelor's,8.2,Education,Research Associate,762367
+Bachelor's,1.7,Finance,Financial Analyst,594295
+Master's,3.1,Retail,Business Analyst,582810
+Master's,1.7,Healthcare,Healthcare Analyst,620000
+Bachelor's,2.9,Retail,Store Manager,593241
+Bachelor's,2.0,Finance,Accountant,674993
+PhD,11.2,Manufacturing,Operations Analyst,1159997
+Master's,4.8,Education,Research Associate,769697
+Master's,4.1,IT,Data Scientist,818886
+PhD,11.9,Retail,Business Analyst,1150090
+Master's,11.5,Healthcare,Administrator,1120839
+Bachelor's,4.3,Healthcare,Healthcare Analyst,643479
+Bachelor's,7.0,Manufacturing,Production Supervisor,806497
+High School,3.6,Manufacturing,Quality Engineer,483223
+Master's,5.4,IT,IT Support,728494
+PhD,2.4,Retail,Business Analyst,701102
+Bachelor's,7.7,Manufacturing,Production Supervisor,883035
+Bachelor's,12.2,Retail,Store Manager,992084
+High School,10.8,Healthcare,Healthcare Analyst,994302
+PhD,6.0,Manufacturing,Production Supervisor,807372
+High School,0.9,Healthcare,Healthcare Analyst,422873
+High School,3.5,Retail,Business Analyst,634101
+Bachelor's,5.3,Education,Administrator,708087
+High School,1.8,Retail,Business Analyst,505332
+Bachelor's,1.5,Manufacturing,Quality Engineer,637071
+Bachelor's,14.3,Education,Lecturer,1169290
+Bachelor's,10.0,Healthcare,Healthcare Analyst,908118
+High School,8.1,Healthcare,Healthcare Analyst,749280
+High School,9.2,Education,Lecturer,794449
+Bachelor's,2.1,IT,Software Engineer,496154
+High School,2.8,Education,Research Associate,467117
+Master's,6.7,IT,Data Analyst,863003
+Bachelor's,7.1,Manufacturing,Quality Engineer,855144
+Bachelor's,1.7,Healthcare,Healthcare Analyst,556307
+Bachelor's,6.4,Healthcare,Administrator,708755
+Bachelor's,5.4,Healthcare,Research Associate,759147
+High School,10.6,Healthcare,Research Associate,980380
+High School,7.1,Healthcare,Research Associate,689245
+Master's,15.4,Healthcare,Healthcare Analyst,1367321
+High School,4.3,Manufacturing,Operations Analyst,438951
+Bachelor's,2.2,Education,Administrator,423507
+Bachelor's,15.1,Manufacturing,Operations Analyst,1257677
+Bachelor's,7.4,Manufacturing,Production Supervisor,814621
+Bachelor's,5.4,Retail,Store Manager,609350
+Master's,2.9,Retail,Business Analyst,602426
+Master's,4.4,IT,IT Support,654154
+Bachelor's,4.2,Education,Research Associate,634522
+Bachelor's,2.1,Finance,Data Analyst,641871
+Bachelor's,0.6,Finance,Accountant,532354
+Bachelor's,4.1,Education,Lecturer,614003
+Master's,9.4,IT,Data Scientist,1017158
+Bachelor's,12.8,Retail,Business Analyst,1096775
+Bachelor's,10.8,Education,Research Associate,954237
+PhD,11.3,Retail,Store Manager,1075988
+High School,2.4,Education,Administrator,439674
+Bachelor's,6.8,Retail,Operations Analyst,851260
+Master's,8.2,IT,Software Engineer,1074258
+Bachelor's,8.5,Retail,Operations Analyst,783261
+High School,5.4,IT,Data Analyst,749896
+Bachelor's,6.2,Finance,Financial Analyst,879020
+PhD,10.6,IT,IT Support,1065974
+High School,8.0,Healthcare,Administrator,816176
+Bachelor's,9.0,Education,Research Associate,864376
+High School,4.0,Finance,Financial Analyst,561353
+High School,8.7,Education,Lecturer,812870
+Master's,6.2,Manufacturing,Production Supervisor,816503
+Bachelor's,9.9,Manufacturing,Production Supervisor,931499
+Bachelor's,3.3,Retail,Operations Analyst,574166
+Bachelor's,9.4,Healthcare,Administrator,860587
+Master's,4.4,Healthcare,Administrator,738458
+High School,9.4,Retail,Business Analyst,849504
+Master's,6.8,Manufacturing,Operations Analyst,849419
+Master's,5.9,Manufacturing,Quality Engineer,820014
+Bachelor's,4.6,Finance,Risk Analyst,699152
+Master's,5.5,Finance,Financial Analyst,797872
+Master's,4.1,Finance,Accountant,599554
+Bachelor's,4.5,Finance,Risk Analyst,805708
+PhD,7.8,Finance,Data Analyst,936806
+Bachelor's,1.2,Education,Administrator,451017
+Master's,9.4,IT,Software Engineer,1111442
+PhD,9.5,Manufacturing,Quality Engineer,1077203
+Bachelor's,4.7,Retail,Operations Analyst,571139
+Master's,6.4,Education,Administrator,763564
+Bachelor's,2.6,Healthcare,Healthcare Analyst,688768
+Master's,7.5,IT,Data Scientist,1126430
+Master's,2.9,Retail,Business Analyst,699976
+Bachelor's,0.2,IT,Software Engineer,572337
+Bachelor's,12.5,Education,Lecturer,1021118
+Bachelor's,2.4,Education,Administrator,551510
+High School,5.4,Finance,Financial Analyst,715529
+High School,6.5,Education,Administrator,684434
+Bachelor's,7.8,Finance,Accountant,839465
+High School,5.7,Finance,Financial Analyst,730159
+Bachelor's,6.9,Education,Research Associate,774470
+Master's,4.6,Retail,Operations Analyst,715208
+Master's,1.5,Finance,Financial Analyst,680092
+Master's,5.6,Retail,Business Analyst,738552
+Bachelor's,8.6,Retail,Business Analyst,790535
+Master's,2.5,Education,Research Associate,695611
+Bachelor's,6.6,IT,Data Analyst,1000002
+Bachelor's,17.4,Finance,Risk Analyst,1627930
+Bachelor's,5.3,Education,Lecturer,589541
+Master's,5.5,Retail,Operations Analyst,695742
+Bachelor's,1.3,Education,Administrator,480693
+Bachelor's,2.3,Healthcare,Research Associate,646773
+PhD,2.9,Finance,Data Analyst,681962
+High School,8.3,Retail,Operations Analyst,758680
+High School,2.7,Finance,Financial Analyst,598136
+PhD,0.9,Healthcare,Administrator,622998
+Bachelor's,7.4,Retail,Operations Analyst,767466
+Bachelor's,3.2,Manufacturing,Quality Engineer,499752
+Master's,1.4,Finance,Risk Analyst,703178
+Master's,9.0,IT,IT Support,1047912
+Bachelor's,4.2,Healthcare,Research Associate,653032
+Master's,7.9,Retail,Business Analyst,922141
+Bachelor's,1.4,Healthcare,Administrator,456958
+High School,0.6,Education,Lecturer,306225
+Bachelor's,6.1,Finance,Accountant,858918
+Bachelor's,2.2,Education,Lecturer,539587
+Master's,6.1,Education,Research Associate,809074
+Master's,6.2,Manufacturing,Quality Engineer,910037
+High School,5.6,Education,Administrator,532635
+Bachelor's,11.2,Manufacturing,Production Supervisor,989950
+Bachelor's,25.0,Healthcare,Research Associate,2270466
+Master's,7.3,Education,Lecturer,797920
+Bachelor's,17.4,Retail,Store Manager,1504752
+Master's,4.3,Retail,Operations Analyst,671419
+Bachelor's,1.8,Finance,Financial Analyst,544085
+Bachelor's,3.3,Education,Research Associate,580875
+Master's,4.5,IT,Data Scientist,870072
+Master's,18.3,Manufacturing,Production Supervisor,1683316
+Bachelor's,5.9,Manufacturing,Production Supervisor,757354
+Master's,11.5,Healthcare,Administrator,1120025
+PhD,4.0,Retail,Store Manager,723819
+Bachelor's,3.7,Retail,Store Manager,570166
+Bachelor's,1.3,IT,Data Scientist,591046
+High School,17.9,Finance,Accountant,1530992
+Master's,14.0,Finance,Accountant,1301147
+Bachelor's,6.6,Retail,Business Analyst,883038
+Bachelor's,4.7,Manufacturing,Quality Engineer,766642
+High School,6.0,Education,Lecturer,683135
+Master's,1.8,Education,Research Associate,578200
+Bachelor's,7.9,Education,Administrator,785083
+Master's,13.2,IT,IT Support,1158099
+Bachelor's,13.7,IT,Software Engineer,1296831
+PhD,1.4,Healthcare,Research Associate,624391
+Bachelor's,11.4,Healthcare,Research Associate,1068523
+Bachelor's,1.8,Education,Research Associate,529120
+Master's,0.6,IT,IT Support,596086
+PhD,11.7,Healthcare,Administrator,1108052
+Bachelor's,3.8,Finance,Data Analyst,658200
+Bachelor's,10.6,Finance,Accountant,1132674
+Master's,10.0,Finance,Accountant,1107314
+Master's,9.2,Finance,Financial Analyst,1025592
+Bachelor's,6.0,Manufacturing,Production Supervisor,730031
+Bachelor's,2.0,Healthcare,Healthcare Analyst,542324
+Master's,4.5,Healthcare,Research Associate,731052
+Master's,13.8,Healthcare,Healthcare Analyst,1308876
+Master's,10.8,Education,Research Associate,1200487
+Bachelor's,4.7,Retail,Store Manager,646734
+High School,4.7,Manufacturing,Quality Engineer,652469
+PhD,8.6,Manufacturing,Operations Analyst,873227
+Master's,6.3,Education,Lecturer,751082
+Master's,4.9,Education,Research Associate,794673
+High School,8.1,IT,Software Engineer,917369
+Bachelor's,8.0,Retail,Operations Analyst,535708
+Master's,3.4,IT,Software Engineer,815612
+High School,7.2,Healthcare,Healthcare Analyst,874081
+PhD,7.6,Manufacturing,Operations Analyst,800466
+Bachelor's,5.7,Healthcare,Administrator,810160
+Master's,3.1,Finance,Accountant,511023
+Master's,4.4,Retail,Operations Analyst,749770
+Bachelor's,2.6,IT,Software Engineer,674638
+Bachelor's,7.3,Finance,Risk Analyst,761852
+Master's,1.4,Retail,Business Analyst,586799
+Bachelor's,14.7,Education,Lecturer,1320007
+Bachelor's,12.8,IT,IT Support,1180725
+Master's,7.8,Education,Research Associate,903614
+PhD,10.4,Retail,Store Manager,1019409
+Bachelor's,9.9,IT,Data Scientist,970308
+Bachelor's,6.4,Healthcare,Healthcare Analyst,822771
+Bachelor's,5.0,Healthcare,Administrator,788734
+Bachelor's,4.6,IT,Software Engineer,852623
+Bachelor's,15.1,Finance,Financial Analyst,1261726
+Bachelor's,3.0,Finance,Accountant,532532
+Master's,3.1,Finance,Accountant,636212
+Bachelor's,11.0,Healthcare,Healthcare Analyst,929657
+PhD,10.3,Healthcare,Administrator,1067994
+Bachelor's,4.8,Finance,Risk Analyst,810172
+High School,8.3,Finance,Accountant,743796
+Master's,9.1,Finance,Data Analyst,1085891
+Master's,1.9,Education,Research Associate,597872
+Bachelor's,13.4,Finance,Data Analyst,1218658
+Bachelor's,9.1,Retail,Business Analyst,894164
+Bachelor's,7.9,Manufacturing,Production Supervisor,709063
+Bachelor's,9.1,Education,Research Associate,858781
+Bachelor's,7.2,Manufacturing,Production Supervisor,799880
+Bachelor's,5.4,Finance,Data Analyst,796769
+High School,6.4,Manufacturing,Operations Analyst,717427
+Bachelor's,1.7,Finance,Accountant,579276
+PhD,18.9,IT,Data Analyst,1779476
+Master's,5.4,Finance,Risk Analyst,889403
+Bachelor's,18.7,Finance,Data Analyst,1748614
+High School,6.5,IT,Software Engineer,801793
+Bachelor's,3.6,IT,Data Analyst,702844
+Bachelor's,13.1,Retail,Business Analyst,1145917
+Master's,7.6,Manufacturing,Quality Engineer,843161
+Master's,23.3,Healthcare,Research Associate,2161949
+PhD,3.6,Retail,Business Analyst,686110
+PhD,13.5,Finance,Accountant,1361550
+PhD,14.0,Healthcare,Administrator,1314637
+PhD,9.6,Retail,Business Analyst,1019052
+High School,14.0,Manufacturing,Production Supervisor,1126471
+Bachelor's,5.4,Healthcare,Research Associate,687772
+Bachelor's,3.0,Finance,Accountant,524023
+Bachelor's,3.9,IT,Data Scientist,797688
+High School,6.2,IT,IT Support,717451
+Master's,9.9,IT,Data Scientist,1201527
+Master's,3.2,Education,Lecturer,586855
+Bachelor's,4.6,Manufacturing,Operations Analyst,792400
+Bachelor's,3.4,Healthcare,Administrator,567117
+Bachelor's,11.1,Education,Lecturer,937616
+Bachelor's,18.6,IT,Software Engineer,1644858
+Master's,2.6,Finance,Risk Analyst,612495
+Bachelor's,8.6,Healthcare,Administrator,962469
+Master's,12.0,Retail,Business Analyst,1226919
+Bachelor's,5.1,Manufacturing,Operations Analyst,734248
+Bachelor's,1.8,Retail,Business Analyst,465354
+Bachelor's,13.1,Finance,Accountant,1320750
+Master's,1.7,Retail,Operations Analyst,525538
+Master's,15.6,IT,Software Engineer,1492681
+Bachelor's,3.3,Finance,Accountant,740022
+PhD,1.5,Manufacturing,Quality Engineer,660829
+Bachelor's,4.1,IT,Data Analyst,851272
+Master's,5.8,Retail,Business Analyst,802767
+High School,6.7,Retail,Business Analyst,682593
+Bachelor's,9.1,Manufacturing,Quality Engineer,870611
+Master's,7.2,Finance,Accountant,784345
+Bachelor's,17.7,IT,Data Scientist,1641653
+Bachelor's,5.6,Manufacturing,Quality Engineer,800599
+Bachelor's,7.4,Manufacturing,Quality Engineer,858724
+Bachelor's,7.0,Education,Administrator,745320
+Master's,1.3,Manufacturing,Production Supervisor,482929
+Master's,2.2,IT,Data Analyst,679147
+Master's,6.2,IT,IT Support,893233
+Bachelor's,8.0,Education,Lecturer,843997
+Bachelor's,0.8,IT,Data Analyst,547438
+Bachelor's,18.2,Retail,Store Manager,1471870
+Bachelor's,8.5,IT,Data Analyst,993817
+Bachelor's,5.9,Education,Research Associate,508226
+PhD,8.2,Retail,Business Analyst,986357
+Master's,4.0,Healthcare,Administrator,845071
+Master's,6.8,IT,IT Support,760556
+Bachelor's,7.5,Retail,Operations Analyst,779311
+Bachelor's,13.2,Finance,Financial Analyst,1249558
+Bachelor's,5.3,Manufacturing,Quality Engineer,680532
+Bachelor's,1.7,Retail,Store Manager,545764
+Bachelor's,2.9,Education,Research Associate,586509
+Bachelor's,4.9,IT,Data Scientist,834700
+Bachelor's,1.9,Education,Administrator,530623
+PhD,2.7,IT,Software Engineer,786489
+Bachelor's,3.0,Education,Lecturer,762691
+PhD,4.7,Manufacturing,Production Supervisor,784238
+Bachelor's,8.4,Finance,Data Analyst,954781
+Bachelor's,4.5,Healthcare,Healthcare Analyst,567820
+Bachelor's,8.8,IT,Data Scientist,993428
+Bachelor's,5.9,Retail,Operations Analyst,786380
+High School,2.8,Finance,Risk Analyst,523795
+High School,7.6,Finance,Accountant,659959
+PhD,6.8,Manufacturing,Production Supervisor,885701
+Bachelor's,9.0,Education,Administrator,938898
+Master's,10.2,Manufacturing,Quality Engineer,1031867
+Bachelor's,13.4,Manufacturing,Operations Analyst,1157440
+Bachelor's,8.6,Manufacturing,Quality Engineer,762046
+Bachelor's,6.7,Retail,Operations Analyst,782797
+Bachelor's,9.0,Healthcare,Healthcare Analyst,957783
+PhD,4.2,Education,Research Associate,612587
+Master's,4.0,Education,Research Associate,741745
+Master's,14.6,Retail,Business Analyst,1372378
+Bachelor's,3.9,Retail,Store Manager,666401
+Bachelor's,3.0,Education,Administrator,573929
+PhD,8.6,Finance,Financial Analyst,1110337
+Bachelor's,4.2,Education,Research Associate,657247
+High School,10.2,Education,Administrator,905563
+Bachelor's,12.8,Finance,Financial Analyst,1103853
+Master's,3.4,Education,Research Associate,539231
+Master's,9.3,Finance,Accountant,968801
+Master's,3.8,Manufacturing,Quality Engineer,679162
+Master's,5.0,Education,Research Associate,745229
+Bachelor's,7.4,Finance,Financial Analyst,920904
+PhD,4.0,Healthcare,Healthcare Analyst,830612
+Bachelor's,6.9,Education,Research Associate,838452
+Master's,5.3,Healthcare,Research Associate,713895
+High School,10.3,Retail,Business Analyst,920629
+PhD,10.3,IT,IT Support,1045013
+Bachelor's,4.0,Education,Lecturer,595764
+High School,7.5,Education,Research Associate,745916
+Bachelor's,11.4,Retail,Store Manager,782042
+Bachelor's,2.6,IT,Software Engineer,831931
+Bachelor's,5.3,Retail,Business Analyst,742417
+Master's,7.3,Healthcare,Research Associate,835879
+Bachelor's,2.6,Healthcare,Healthcare Analyst,705479
+PhD,4.4,Healthcare,Research Associate,751217
+Bachelor's,16.5,Manufacturing,Quality Engineer,1431664
+Master's,3.9,Manufacturing,Quality Engineer,661137
+Bachelor's,4.2,Healthcare,Healthcare Analyst,770779
+Master's,8.5,IT,Data Scientist,1060626
+Bachelor's,2.3,Retail,Operations Analyst,534316
+Bachelor's,5.4,Finance,Data Analyst,864046
+PhD,3.1,IT,IT Support,754234
+Bachelor's,6.9,Manufacturing,Operations Analyst,785267
+Bachelor's,0.3,Healthcare,Administrator,502775
+Master's,6.3,Manufacturing,Quality Engineer,982601
+Master's,7.4,Retail,Operations Analyst,865432
+High School,4.4,IT,IT Support,616389
+Bachelor's,4.7,Finance,Data Analyst,760491
+Master's,4.0,Manufacturing,Operations Analyst,778178
+Master's,5.3,Education,Lecturer,691652
+PhD,14.7,Manufacturing,Production Supervisor,1357111
+Bachelor's,10.5,Healthcare,Research Associate,897316
+Master's,5.3,Manufacturing,Quality Engineer,688649
+Bachelor's,4.4,Retail,Business Analyst,625143
+PhD,9.9,Healthcare,Healthcare Analyst,1067662
+Bachelor's,6.6,Retail,Operations Analyst,863190
+Master's,2.5,Education,Research Associate,624840
+Bachelor's,4.9,Finance,Accountant,670515
+Bachelor's,13.8,Finance,Data Analyst,1235833
+Master's,8.3,Education,Lecturer,976121
+Bachelor's,4.4,Finance,Data Analyst,807030
+PhD,1.6,Healthcare,Healthcare Analyst,635030
+Bachelor's,6.9,Finance,Data Analyst,835036
+Master's,6.0,Manufacturing,Production Supervisor,865121
+Bachelor's,5.2,Finance,Risk Analyst,740834
+Bachelor's,10.0,Manufacturing,Operations Analyst,982682
+Bachelor's,8.4,Retail,Business Analyst,1014811
+Bachelor's,1.7,Education,Lecturer,501748
+High School,6.0,Retail,Operations Analyst,596585
+Master's,2.1,IT,Data Analyst,685874
+Master's,4.1,Healthcare,Administrator,652649
+Master's,2.0,Finance,Accountant,543382
+High School,2.0,Retail,Operations Analyst,484567
+Bachelor's,7.5,Education,Administrator,842659
+Bachelor's,7.0,Finance,Risk Analyst,878791
+Master's,5.7,Manufacturing,Production Supervisor,751880
+Master's,3.8,Manufacturing,Quality Engineer,625098
+Bachelor's,1.8,Healthcare,Administrator,498854
+Master's,4.1,Healthcare,Healthcare Analyst,676646
+Bachelor's,7.0,IT,Data Analyst,793283
+Bachelor's,6.9,Healthcare,Administrator,896791
+Bachelor's,13.6,Healthcare,Healthcare Analyst,1238970
+Bachelor's,12.3,Education,Lecturer,1110088
+Master's,5.8,Retail,Store Manager,804021
+PhD,4.1,Education,Research Associate,773317
+Bachelor's,3.1,IT,IT Support,584348
+Bachelor's,1.6,Retail,Operations Analyst,505916
+Master's,2.3,Healthcare,Research Associate,597113
+PhD,7.0,Healthcare,Healthcare Analyst,942500
+Master's,8.8,Retail,Store Manager,925962
+Bachelor's,4.7,Retail,Operations Analyst,624527
+Master's,22.8,IT,Data Scientist,2118468
+Bachelor's,2.3,Healthcare,Administrator,544105
+PhD,1.4,Education,Research Associate,569522
+Bachelor's,22.6,Manufacturing,Quality Engineer,1871014
+Master's,1.7,Finance,Risk Analyst,711398
+High School,4.7,Manufacturing,Operations Analyst,667147
+Bachelor's,3.3,Retail,Store Manager,725943
+Master's,7.4,Finance,Financial Analyst,929372
+Master's,4.4,Education,Administrator,628784
+Bachelor's,8.8,Education,Administrator,766640
+PhD,10.1,Retail,Store Manager,1041700
+Master's,1.6,Finance,Accountant,626351
+Bachelor's,3.0,Finance,Data Analyst,608266
+Bachelor's,9.3,Manufacturing,Quality Engineer,910272
+Bachelor's,11.4,Manufacturing,Quality Engineer,919995
+Master's,6.5,Healthcare,Healthcare Analyst,898214
+Bachelor's,7.8,Education,Lecturer,755506
+Bachelor's,14.1,Education,Lecturer,1197925
+PhD,4.4,Finance,Financial Analyst,756065
+PhD,6.5,Education,Administrator,785147
+Master's,12.4,Finance,Risk Analyst,1251475
+PhD,12.9,Healthcare,Research Associate,1258284
+Master's,5.4,IT,Data Scientist,936983
+Master's,3.1,Healthcare,Research Associate,749740
+Master's,5.3,Retail,Store Manager,768226
+Bachelor's,5.7,Healthcare,Administrator,773941
+Bachelor's,3.0,Education,Administrator,629997
+Bachelor's,3.4,IT,Software Engineer,753831
+Master's,12.9,Manufacturing,Operations Analyst,1196632
+Bachelor's,8.0,Healthcare,Administrator,896592
+Bachelor's,4.7,Education,Research Associate,719146
+Bachelor's,2.4,Retail,Store Manager,556957
+Bachelor's,3.4,Manufacturing,Production Supervisor,507249
+Bachelor's,1.3,IT,IT Support,462905
+Master's,6.6,Healthcare,Administrator,795334
+Master's,3.3,IT,Software Engineer,817275
+Bachelor's,7.0,Healthcare,Administrator,777612
+High School,9.2,IT,IT Support,934888
+Bachelor's,7.1,Manufacturing,Operations Analyst,884690
+Master's,4.3,Finance,Data Analyst,861546
+Master's,2.9,Finance,Accountant,759160
+Bachelor's,2.1,IT,IT Support,491795
+Master's,12.1,Retail,Operations Analyst,1150829
+High School,6.8,Retail,Operations Analyst,649111
+Bachelor's,4.4,Education,Administrator,501611
+PhD,8.4,IT,Data Analyst,1018402
+Bachelor's,10.9,Healthcare,Administrator,1083046
+Bachelor's,3.3,Retail,Business Analyst,631548
+Bachelor's,6.7,Manufacturing,Operations Analyst,909558
+Master's,6.8,IT,Data Analyst,915120
+PhD,13.7,IT,Data Scientist,1604989
+PhD,4.4,Finance,Risk Analyst,880339
+High School,2.8,Retail,Operations Analyst,482061
+Bachelor's,7.2,Finance,Financial Analyst,806240
+Master's,8.9,Retail,Business Analyst,1021445
+Bachelor's,6.3,Education,Administrator,674962
+Master's,14.3,Retail,Operations Analyst,1232984
+Master's,4.4,Education,Administrator,747080
+High School,6.4,Finance,Financial Analyst,853084
+Master's,1.7,Education,Research Associate,621983
+Bachelor's,2.7,Finance,Financial Analyst,631858
+Bachelor's,3.4,Finance,Data Analyst,678487
+Bachelor's,4.9,Finance,Financial Analyst,765909
+Bachelor's,1.9,IT,IT Support,599664
+Master's,8.4,IT,Data Analyst,1088070
+Master's,3.1,Finance,Financial Analyst,755130
+PhD,20.3,IT,IT Support,2011290
+PhD,3.2,Healthcare,Administrator,744718
+Bachelor's,6.0,IT,Software Engineer,836738
+High School,5.5,IT,Data Scientist,839866
+Master's,2.5,Retail,Business Analyst,725886
+PhD,4.9,IT,Data Scientist,1059689
+Bachelor's,4.9,IT,Software Engineer,871948
+Bachelor's,10.1,IT,Software Engineer,1074807
+Bachelor's,7.4,IT,Software Engineer,910715
+High School,8.3,Manufacturing,Operations Analyst,829207
+Master's,10.0,Education,Lecturer,1091008
+Bachelor's,8.4,Education,Research Associate,870283
+Master's,6.7,Manufacturing,Operations Analyst,862945
+Master's,3.3,IT,Data Analyst,724941
+Master's,6.4,Education,Research Associate,771487
+Bachelor's,2.9,IT,Software Engineer,680261
+Bachelor's,5.2,Manufacturing,Operations Analyst,709203
+Master's,4.7,Healthcare,Research Associate,851076
+Master's,5.0,Retail,Operations Analyst,704419
+Bachelor's,1.9,Finance,Financial Analyst,617220
+Master's,0.3,Manufacturing,Operations Analyst,444350
+Bachelor's,4.1,Healthcare,Administrator,674781
+Master's,11.5,Manufacturing,Production Supervisor,1188884
+High School,5.9,Retail,Business Analyst,772392
+Bachelor's,10.9,Education,Administrator,975157
+Bachelor's,2.9,Healthcare,Healthcare Analyst,633133
+High School,4.0,Healthcare,Healthcare Analyst,573019
+High School,21.1,Education,Administrator,1750419
+High School,3.0,Healthcare,Healthcare Analyst,551408
+Bachelor's,8.2,Finance,Financial Analyst,945259
+Master's,8.2,Healthcare,Research Associate,930426
+High School,7.6,IT,Data Scientist,924575
+Master's,8.2,Finance,Accountant,937352
+Master's,3.0,Healthcare,Research Associate,635238
+Bachelor's,4.3,Education,Research Associate,739579
+Bachelor's,0.4,Education,Research Associate,601986
+Master's,14.0,Finance,Financial Analyst,1284516
+Master's,8.2,Healthcare,Administrator,814606
+Bachelor's,3.4,IT,Software Engineer,654585
+Master's,2.9,Education,Administrator,579086
+High School,11.6,Finance,Risk Analyst,1149754
+Bachelor's,3.2,Education,Lecturer,604831
+Master's,3.3,Retail,Operations Analyst,642782
+Bachelor's,2.4,Education,Lecturer,559181
+Master's,9.3,Finance,Accountant,971656
+Bachelor's,10.8,Retail,Operations Analyst,964844
+Master's,4.8,Education,Administrator,683294
+Bachelor's,10.9,Manufacturing,Production Supervisor,903964
+Bachelor's,7.2,Retail,Store Manager,688915
+Bachelor's,2.3,Retail,Operations Analyst,451698
+Bachelor's,13.4,IT,Data Analyst,1293955
+Master's,2.4,Retail,Store Manager,585748
+High School,5.0,Education,Lecturer,629719
+High School,4.8,Finance,Accountant,535022
+Bachelor's,4.2,Finance,Financial Analyst,636968
+Bachelor's,0.9,Education,Lecturer,489909
+Master's,18.4,Finance,Accountant,1500874
+Bachelor's,1.1,Healthcare,Research Associate,576801
+PhD,13.9,Education,Research Associate,1176942
+Bachelor's,2.8,Manufacturing,Quality Engineer,635417
+Master's,3.6,Retail,Store Manager,574442
+Bachelor's,13.1,IT,Data Scientist,1366197
+Bachelor's,7.7,Finance,Financial Analyst,1123930
+Master's,1.7,Retail,Store Manager,385643
+PhD,1.7,Manufacturing,Production Supervisor,663600
+Master's,6.9,Finance,Financial Analyst,811269
+Bachelor's,2.4,Finance,Risk Analyst,687540
+Bachelor's,7.9,Healthcare,Research Associate,837360
+Master's,8.5,Manufacturing,Quality Engineer,940886
+Bachelor's,3.1,Finance,Accountant,576940
+Master's,3.8,Manufacturing,Quality Engineer,738335
